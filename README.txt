@@ -1,30 +1,27 @@
-C++ LAB ASSIGNMENT: LOOPS — SOLUTIONS
+SIMPLE PROBLEMS ON OBJECTS — C++ LAB SOLUTIONS
 
-Contains 44 separate C++17 source files covering Parts A through G:
-A: for loops (A1-A7)
-B: while loops (B1-B7)
-C: do-while loops (C1-C5)
-D: nested loops and patterns (D1-D9)
-E: break, continue and loop control (E1-E6)
-F: range-based for loops (F1-F5)
-G: challenge problems (G1-G5)
+10 separate C++ programs based on the supplied 3-page PDF.
 
-HOW TO COMPILE ONE PROGRAM
-    g++ -std=c++17 -Wall A1_multiplication_table.cpp -o program
+Q1  Constructor and destructor
+Q2  Object as a function argument
+Q3  Passing objects by reference
+Q4  Default copy constructor
+Q5  Objects as member-function arguments
+Q6  Returning objects from functions
+Q7  enum and objects (higher card wins)
+Q8  Static data member (visitor count)
+Q9  Static data member (automatic roll numbers)
+Q10 Const member function and const object
+
+Compile ONE file at a time:
+    g++ -std=c++17 -Wall Q1_lamp_constructor_destructor.cpp -o program
     ./program
 
-On Windows:
-    g++ -std=c++17 -Wall A1_multiplication_table.cpp -o program.exe
-    program.exe
+Each file has its own main() function, so do not compile all files together.
 
-IMPORTANT
-- Compile and run one .cpp file at a time. Each file has its own main().
-- Fill in your name, enrolment number and date in the comment block at the
-  top of each program before submission.
-- G3 uses 1234 as a demonstration PIN. Change it if your instructor specifies
-  another PIN.
-- C3 uses fixed secret number 37 to match the sample interaction.
-- B4 follows the assignment's definition for 3-digit Armstrong numbers.
-- The PDF describes E6 as three separate buggy loops to fix; this solution
-  puts all three corrected versions in one program.
-- These are solutions based on the tasks in the supplied 8-page PDF.
+Notes:
+- Q1 destructor runs automatically when the local object goes out of scope.
+- Q3 removing & means the function changes a copy, not the original object.
+- Q4 Book b2 = b1 uses the default copy constructor.
+- Q8 and Q9 static members are shared by all objects of the class.
+- Q10 a const object can call only const member functions.
