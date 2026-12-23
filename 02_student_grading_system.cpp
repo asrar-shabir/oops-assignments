@@ -24,7 +24,7 @@ int main() {
     if (failed > 1) {
         cout << "Repeat Year";
     } else {
-        // Grade scale used because the assignment does not specify cut-offs.
+    
         if (percentage >= 80)
             cout << "Grade A";
         else if (percentage >= 70)
