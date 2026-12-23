@@ -8,8 +8,7 @@ int main() {
     cin >> r1 >> i1;
     cout << "Enter real and imaginary parts of second complex number: ";
     cin >> r2 >> i2;
-
-    // Compare squared magnitudes: r*r + i*i
+    
     double m1 = r1 * r1 + i1 * i1;
     double m2 = r2 * r2 + i2 * i2;
 
